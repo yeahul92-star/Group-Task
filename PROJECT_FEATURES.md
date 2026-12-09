@@ -7,3 +7,6 @@ Design a user-friendly and visually consistent interface for JobShield BD to ens
 ##T-03: Fake Job Advertisement Reporting
 This feature allows users to report suspicious or potentially fake job advertisements by submitting advertisement details and providing supporting information. The submitted reports are stored in the system for further review and investigation by the verification team.
 **Status: Implemented**
+##T-03: Fake Job Advertisement Reporting
+This feature allows users to report suspicious or potentially fake job advertisements by submitting advertisement details and providing supporting information. The submitted reports are stored in the system for further review and investigation by the verification team.
+**Status Implemented**
